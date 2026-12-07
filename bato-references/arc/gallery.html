@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arc.net Feature Reference Gallery — Bato</title>
+  <style>
+    :root { color-scheme: dark light; --bg: #0f1115; --card: #181b22; --border: #2a2f3a; --text: #eef1f7; --muted: #9aa3b2; }
+    @media (prefers-color-scheme: light) {
+      :root { --bg: #f6f7f9; --card: #ffffff; --border: #e3e6ec; --text: #14171f; --muted: #5a6475; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; background: var(--bg); color: var(--text); padding: 32px; }
+    header { max-width: 1400px; margin: 0 auto 28px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px; }
+    h1 { margin: 0; font-size: 24px; }
+    .meta { color: var(--muted); font-size: 14px; }
+    .filters { max-width: 1400px; margin: 0 auto 20px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .filters button { border: 1px solid var(--border); background: var(--card); color: var(--text); padding: 6px 12px; border-radius: 999px; cursor: pointer; font-size: 13px; }
+    .filters button.active { background: #3a88c4; color: #fff; border-color: #3a88c4; }
+    .grid { max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+    .card a { display: block; background: #fff; }
+    .card img { width: 100%; height: auto; display: block; }
+    .card .info { padding: 14px 16px; }
+    .card h2 { margin: 0 0 6px; font-size: 15px; }
+    .card p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.45; }
+    .tag { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 999px; background: rgba(58,136,196,.16); color: #5aa9e6; margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Arc.net Feature Reference Gallery</h1>
+    <div class="meta">Captured 2026-12-07 from https://arc.net/ · 19 screenshots for Bato design reference</div>
+  </header>
+  <div class="filters" id="filters"></div>
+  <main class="grid" id="grid"></main>
+  <script>
+    const items = [
+      { file: "05-feature-spaces-profiles-personal.png", cat: "Features", title: "Spaces → Profiles (Personal)", desc: "Personal profile switcher, 2x3 favorites grid, pinned Spotify, Read Later, Road Trip folder." },
+      { file: "06-feature-spaces-profiles-work.png", cat: "Features", title: "Spaces → Profiles (Work)", desc: "Work profile state with Slack/GitHub/Notion/Figma/Calendar/Gmail favorites and H2 Launch folder." },
+      { file: "07-feature-themes-blue-default.png", cat: "Themes", title: "Themes — Blue (Default) + Intensity Dial", desc: "8-swatch color palette and tactile 0–11 wash intensity dial." },
+      { file: "08-feature-themes-green.png", cat: "Themes", title: "Themes — Green (#3eb489 / #c8e8ad)", desc: "Green profile theme wash." },
+      { file: "08-feature-themes-purple.png", cat: "Themes", title: "Themes — Purple (#5f5b9e / #e2bebf)", desc: "Purple profile theme wash." },
+      { file: "08-feature-themes-orange.png", cat: "Themes", title: "Themes — Orange (#d87249 / #ffd1b1)", desc: "Orange profile theme wash." },
+      { file: "08-feature-themes-neutral.png", cat: "Themes", title: "Themes — Neutral (#e3e6ec / #d3cdd6)", desc: "Neutral profile theme wash." },
+      { file: "09-feature-folders-expanded.png", cat: "Features", title: "Folders → Nestable Tab Groups (Expanded)", desc: "Tinted collapsible folder cards: Road Trip, Reading List, Playlists." },
+      { file: "10-feature-folders-collapsed.png", cat: "Features", title: "Folders → Nested Sub-Group (Playlists → Jazz)", desc: "Road Trip collapsed, showing nested Jazz folder card inside Playlists." },
+      { file: "11-feature-sidebar.png", cat: "Features", title: "Vertical Sidebar + Cmd/Ctrl+S", desc: "Vertical sidebar tab layout, favorites row, group card, and sidebar toggle." },
+      { file: "12-feature-pinned-tabs.png", cat: "Features", title: "Pinned Tabs & Favorites", desc: "Top favorite tiles, pinned tab row, divider, and custom tab names (e.g. Morning paper)." },
+      { file: "13-feature-air-traffic-control.png", cat: "Features", title: "Air Traffic Control → Link Rules", desc: "Domain contains rule modal routing github/figma links to Work profile." },
+      { file: "04-move-to-dia-intro.png", cat: "Page", title: "Feature Navigation Header", desc: "6 jump pills: Spaces, Themes, Folders, Sidebar, Pinned Tabs, Air Traffic Control." },
+      { file: "01-hero.png", cat: "Page", title: "Hero — A farewell to Arc", desc: "Top hero banner with team signatures." },
+      { file: "02-announcement-expanded.png", cat: "Page", title: "Expanded Farewell Announcement", desc: "Full announcement letter inside hero." },
+      { file: "03-timeline.png", cat: "Page", title: "Deprecation Timeline", desc: "Oct 22, Nov 23, Dec 22 milestones." },
+      { file: "14-faq-collapsed.png", cat: "Page", title: "FAQ Overview", desc: "All 8 FAQ questions." },
+      { file: "15-faq-expanded.png", cat: "Page", title: "FAQ Expanded", desc: "Expanded FAQ item styling." },
+      { file: "00-full-page-arc-net.png", cat: "Full", title: "Full Page Capture", desc: "Complete top-to-bottom capture of https://arc.net/." }
+    ];
+    const cats = ["All", "Features", "Themes", "Page", "Full"];
+    let active = "All";
+    const fEl = document.getElementById("filters");
+    const gEl = document.getElementById("grid");
+    function render() {
+      fEl.innerHTML = cats.map(c => `<button class="${c===active?'active':''}" onclick="setCat('${c}')">${c}</button>`).join("");
+      const list = active === "All" ? items : items.filter(i => i.cat === active);
+      gEl.innerHTML = list.map(i => `
+        <article class="card">
+          <a href="screenshots/${i.file}" target="_blank"><img loading="lazy" src="screenshots/${i.file}" alt="${i.title}"></a>
+          <div class="info">
+            <span class="tag">${i.cat}</span>
+            <h2>${i.title}</h2>
+            <p>${i.desc}</p>
+          </div>
+        </article>
+      `).join("");
+    }
+    window.setCat = c => { active = c; render(); };
+    render();
+  </script>
+</body>
+</html>

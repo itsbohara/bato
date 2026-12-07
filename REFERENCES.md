@@ -25,3 +25,7 @@ The private index distinguishes intermediate/loading states, final results and m
 - [Mac changelog](https://www.diabrowser.com/changelog/mac)
 
 Official product descriptions and observed UI are reference material. They do not change Bato's agreed scope: AI and sync remain deferred in V1. Capture work adds no application functionality or readiness percentage.
+
+## Public Arc.net reference archive (2026-12-07)
+
+Public marketing captures of Arc's core UI features from `https://arc.net/` ("A farewell to Arc") are tracked in [bato-references/arc/index.md](bato-references/arc/index.md) with a local visual browser at [bato-references/arc/gallery.html](bato-references/arc/gallery.html). They contain only public site mockups (no personal browser profiles, tabs, or cookies) covering Spaces/Profiles, Themes and intensity dial, nestable Folders/Tab Groups, vertical Sidebar, Pinned Tabs/Favorites, and Air Traffic Control Link Rules.

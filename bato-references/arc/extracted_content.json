@@ -1,0 +1,42 @@
+{
+  "announcement": {
+    "found": true,
+    "tag": "DIV",
+    "cls": "hero-text is-open",
+    "text": "We\u2019ve decided to sunset Arc on December\u00a022,\u00a02026\n\nThat\u2019s not an\u00a0easy sentence to\u00a0write. We\u00a0spent years building Arc\u00a0and celebrating each and\u00a0every release along the\u00a0way: we\u00a0have so much pride and\u00a0love for\u00a0what we\u00a0made alongside the\u00a0Arc\u00a0community.\n\nOur\u00a0priority is\u00a0to\u00a0deliver best-in-class security for\u00a0our\u00a0members. Keeping a\u00a0browser secure takes constant, dedicated\u00a0work that is\u00a0only increasing in\u00a0the\u00a0age of\u00a0AI. Dia, our\u00a0new browser, was\u00a0built from the\u00a0ground up to\u00a0meet today\u2019s security standards, so that\u2019s where our\u00a0engineering and\u00a0security teams will focus moving\u00a0forward.\n\nWe\u2019ve worked to\u00a0make switching to\u00a0Dia as\u00a0easy as\u00a0possible for\u00a0Arc members. Here\u2019s\u00a0how:\n\nYour passwords, bookmarks, extensions and\u00a0history come over to\u00a0Dia\u00a0seamlessly.\nSpaces, Folders, and\u00a0Tab Groups are in\u00a0Dia and\u00a0import over with your data\u00a0intact.\nDia now surpasses Arc benchmarks in\u00a0stability, speed, and\u00a0security.\n\nThe\u00a0browser features you use in\u00a0Arc are\u00a0free\u00a0in\u00a0Dia, and\u00a0the\u00a0AI is\u00a0optional.\n\nThank you for\u00a0using Arc, for\u00a0pushing us to\u00a0make it\u00a0better, and\u00a0for\u00a0building alongside us. The\u00a0team that made Arc is\u00a0the\u00a0same team behind Dia, and\u00a0some of\u00a0our\u00a0most ambitious work is\u00a0just ahead. We\u2019d love for\u00a0you to\u00a0be there with us when\u00a0it\u00a0lands.\n\nFOR\u00a0EVERYONE\u00a0AT"
+  },
+  "faq": [
+    {
+      "question": "When will I no longer be able to use Arc?",
+      "answer": "Arc for\u00a0macOS and\u00a0Windows will remain available until December\u00a022, 2026. Until then, Arc will continue to\u00a0work as\u00a0usual and\u00a0will receive basic\u00a0updates.\n\nOn\u00a0December\u00a022, 2026, Arc for\u00a0macOS and\u00a0Windows will stop working, and\u00a0you will no longer be able to\u00a0sign in\u00a0to\u00a0your Arc\u00a0account.\n\nAs\u00a0of\u00a0October\u00a022, 2026, new Arc accounts can no longer be created. Existing accounts are not affected by\u00a0this\u00a0change."
+    },
+    {
+      "question": "What is replacing Arc?",
+      "answer": "Dia is\u00a0replacing Arc. It\u2019s the\u00a0new browser from the\u00a0team that built Arc, and\u00a0it\u00a0keeps the\u00a0Arc features you rely on, like vertical tabs in\u00a0the\u00a0Sidebar, Spaces (now called Profiles), Pinned Tabs, Folders, and\u00a0Split View. You can bring your Arc data (passwords, extensions, profiles, tabs) over in\u00a0a\u00a0few clicks, and\u00a0Dia is\u00a0free to\u00a0download for\u00a0macOS and\u00a0Windows at\u00a0diabrowser.com."
+    },
+    {
+      "question": "Can I import Arc data into Dia?",
+      "answer": "Yes, in\u00a0just a\u00a0few clicks during sign up. Download Dia, and\u00a0when it\u00a0asks which browser to\u00a0import from, select Arc. Dia brings over your passwords, history, tabs, Profiles, Folders, bookmarks, and\u00a0extensions, on\u00a0both macOS and\u00a0Windows.\n\nAlready using Dia? You can import from Arc at\u00a0any time before December\u00a022, 2026. On\u00a0macOS, go to\u00a0Dia\u00a0> Import from Another Browser from the\u00a0Mac menu bar. On\u00a0Windows, open the\u00a0Dia app menu and\u00a0select Import from another browser."
+    },
+    {
+      "question": "Can I export my tabs out of Arc?",
+      "answer": "Yes. If\u00a0you\u2019re moving to\u00a0Dia, you don\u2019t need to\u00a0export anything first, because Dia brings your logins, extensions, Spaces, Favorites, Pinned Tabs and\u00a0Folders straight over from\u00a0Arc.\n\nIf\u00a0you\u2019d like to\u00a0use your tabs in\u00a0another browser, you can save them as\u00a0a\u00a0list of\u00a0links before December\u00a022, 2026.\n\nON MACOS\nGo to\u00a0Arc\u00a0> Settings in\u00a0the\u00a0Mac menu\u00a0bar.\nSelect Advanced, then Export Data.\nChoose where to\u00a0save the\u00a0file, then select Save.\nON WINDOWS\nOpen Arc\u2019s settings: press \nCtrl\n+\n,\n, or\u00a0open the\u00a0Arc menu and\u00a0select Settings.\nIn\u00a0the\u00a0Advanced section, find Export Spaces and\u00a0tabs and\u00a0select Export Data.\nChoose where to\u00a0save the\u00a0file, then select Save.\n\nHaven\u2019t opened Arc in\u00a0a\u00a0while? You can still export your data before December\u00a022. Download Arc again using the\u00a0link for\u00a0your computer, then export your data from inside the\u00a0app.\n\nDownload Arc for\u00a0macOS\nDownload Arc for\u00a0Windows\nON IOS (ARC\u00a0SEARCH)\n\nTap the\u00a0Tab Switcher icon in\u00a0the\u00a0bottom-left corner, tap Settings, then tap Export Data to\u00a0share or\u00a0copy a\u00a0list of\u00a0your open\u00a0tabs.\n\nON ANDROID (ARC\u00a0SEARCH)\n\nTap the\u00a0Tab Switcher (the\u00a0stacked tabs button) in\u00a0the\u00a0bottom-left corner, tap Settings (\u2699\ufe0f), tap Storage, then tap Export data to\u00a0share or\u00a0copy a\u00a0list of\u00a0your open\u00a0tabs."
+    },
+    {
+      "question": "What happens to my Arc data?",
+      "answer": "We\u00a0will deactivate all Arc accounts on\u00a0December\u00a022, 2026. Once an\u00a0Arc account is\u00a0deactivated, personal data related to\u00a0the\u00a0account is\u00a0deleted within\u00a030\u00a0days.\n\nIf\u00a0you have an\u00a0account for\u00a0both Dia and\u00a0Arc, this will only affect personal data related to\u00a0your Arc\u00a0account.\n\nAs\u00a0of\u00a0December\u00a022, 2026, we\u00a0will no longer be able to\u00a0identify or\u00a0retrieve Arc user data for\u00a0data requests. To\u00a0keep your data, export it\u00a0from Arc or\u00a0import it\u00a0into Dia before December\u00a022, 2026. For\u00a0instructions, see the\u00a0FAQs \u201cCan I\u00a0export my tabs out of\u00a0Arc?\u201d and\u00a0\u201cCan I\u00a0import Arc data into\u00a0Dia?\u201d."
+    },
+    {
+      "question": "What about Arc\u00a0Search on mobile?",
+      "answer": "Because Arc is\u00a0shutting down, Arc\u00a0Search is\u00a0changing on\u00a0iOS and\u00a0Android. Here\u2019s what to\u00a0expect on\u00a0each\u00a0platform.\n\nARC\u00a0SEARCH ON IOS\nNovember\u00a023, 2026: Browse for\u00a0Me and\u00a0other AI features turn off, and\u00a0you can no longer sign in\u00a0or\u00a0sync with Arc. You\u2019ll still be able to\u00a0use a\u00a0lite version of\u00a0the\u00a0mobile browser.\nTo\u00a0save your open tabs, go to\u00a0Settings\u00a0> Export Open\u00a0Tabs\u2026\nARC\u00a0SEARCH ON ANDROID\nNovember\u00a023, 2026: Browse for\u00a0Me and\u00a0other AI features turn off, and\u00a0you can no longer sign in\u00a0or\u00a0sync with\u00a0Arc.\nDecember\u00a022, 2026: Arc\u00a0Search for\u00a0Android is\u00a0deprecated fully and\u00a0removed from the\u00a0Google Play Store.\nTo\u00a0save your open tabs, go to\u00a0App Settings\u00a0> Export Data."
+    },
+    {
+      "question": "I have a more specific question, where can I get help?",
+      "answer": "Until December\u00a022, 2026, you can reach our\u00a0team through the\u00a0chat on\u00a0the\u00a0Arc Help Center at\u00a0resources.arc.net. The\u00a0Help Center also covers the\u00a0full Arc deprecation timeline, how to\u00a0move to\u00a0Dia, and\u00a0how to\u00a0export or\u00a0delete your Arc\u00a0data.\n\nAlready using Dia? You can chat with Dia\u2019s support team from inside Dia. On\u00a0macOS, go to\u00a0Help\u00a0> Chat with Support. On\u00a0Windows, open the\u00a0Dia app menu and\u00a0select Help\u00a0> Chat with support."
+    },
+    {
+      "question": "What is Dia and why is it a good replacement for Arc?",
+      "answer": "Dia is\u00a0made by\u00a0the\u00a0team that made Arc, and\u00a0it\u2019s where all of\u00a0our\u00a0focus is\u00a0going, including our\u00a0whole security team. It\u2019s built from the\u00a0ground up for\u00a0today\u2019s security threats, it\u00a0has Arc\u2019s greatest hits, and\u00a0it\u2019s a\u00a0lot faster. The\u00a0browser features you use in\u00a0Arc are\u00a0free\u00a0in\u00a0Dia, and\u00a0the\u00a0AI is\u00a0optional. Give Dia a\u00a0try."
+    }
+  ]
+}

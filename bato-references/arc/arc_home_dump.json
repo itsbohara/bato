@@ -1,0 +1,1738 @@
+{
+  "url": "https://arc.net/",
+  "title": "A farewell to Arc",
+  "scrollHeight": 6282,
+  "innerWidth": 1874,
+  "innerHeight": 946,
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "A farewell to Arc",
+      "y": 204
+    },
+    {
+      "tag": "H2",
+      "text": "",
+      "y": 762
+    },
+    {
+      "tag": "H2",
+      "text": "Timeline",
+      "y": 876
+    },
+    {
+      "tag": "H2",
+      "text": "Bring your Arc setup to\u00a0Dia",
+      "y": 1511
+    },
+    {
+      "tag": "H3",
+      "text": "Your Spaces are now Profiles",
+      "y": 2405
+    },
+    {
+      "tag": "H3",
+      "text": "Give every Profile its own color",
+      "y": 2405
+    },
+    {
+      "tag": "H3",
+      "text": "Your Folders are now nestable Tab Groups",
+      "y": 2919
+    },
+    {
+      "tag": "H3",
+      "text": "Keep your tabs in the Sidebar",
+      "y": 3865
+    },
+    {
+      "tag": "H3",
+      "text": "Bring your Pinned Tabs and Favorites",
+      "y": 3865
+    },
+    {
+      "tag": "H3",
+      "text": "Send every link to the right Profile",
+      "y": 4309
+    },
+    {
+      "tag": "H2",
+      "text": "Questions",
+      "y": 5007
+    },
+    {
+      "tag": "H3",
+      "text": "When will I no longer be able to use Arc?",
+      "y": 5165
+    },
+    {
+      "tag": "H3",
+      "text": "What is replacing Arc?",
+      "y": 5240
+    },
+    {
+      "tag": "H3",
+      "text": "Can I import Arc data into Dia?",
+      "y": 5315
+    },
+    {
+      "tag": "H3",
+      "text": "Can I export my tabs out of Arc?",
+      "y": 5391
+    },
+    {
+      "tag": "H4",
+      "text": "ON MACOS",
+      "y": 5673
+    },
+    {
+      "tag": "H4",
+      "text": "ON WINDOWS",
+      "y": 5817
+    },
+    {
+      "tag": "H4",
+      "text": "ON IOS (ARC\u00a0SEARCH)",
+      "y": 6203
+    },
+    {
+      "tag": "H4",
+      "text": "ON ANDROID (ARC\u00a0SEARCH)",
+      "y": 6301
+    },
+    {
+      "tag": "H3",
+      "text": "What happens to my Arc data?",
+      "y": 5466
+    },
+    {
+      "tag": "H3",
+      "text": "What about Arc\u00a0Search on mobile?",
+      "y": 5542
+    },
+    {
+      "tag": "H4",
+      "text": "ARC\u00a0SEARCH ON IOS",
+      "y": 5722
+    },
+    {
+      "tag": "H4",
+      "text": "ARC\u00a0SEARCH ON ANDROID",
+      "y": 5881
+    },
+    {
+      "tag": "H3",
+      "text": "I have a more specific question, where can I get help?",
+      "y": 5617
+    },
+    {
+      "tag": "H3",
+      "text": "What is Dia and why is it a good replacement for Arc?",
+      "y": 5692
+    }
+  ],
+  "links": [
+    {
+      "text": "",
+      "href": "https://www.diabrowser.com/",
+      "y": 1102
+    },
+    {
+      "text": "Spaces",
+      "href": "https://arc.net/#profiles",
+      "y": 1757
+    },
+    {
+      "text": "Themes",
+      "href": "https://arc.net/#themes",
+      "y": 1757
+    },
+    {
+      "text": "Folders",
+      "href": "https://arc.net/#folders",
+      "y": 1757
+    },
+    {
+      "text": "Sidebar",
+      "href": "https://arc.net/#sidebar",
+      "y": 1757
+    },
+    {
+      "text": "Pinned Tabs",
+      "href": "https://arc.net/#pinned-tabs",
+      "y": 1757
+    },
+    {
+      "text": "Air Traffic Control",
+      "href": "https://arc.net/#air-traffic-control",
+      "y": 1757
+    },
+    {
+      "text": "Move your Arc setup to Dia",
+      "href": "https://www.diabrowser.com/download",
+      "y": 4740
+    },
+    {
+      "text": "Learn more about Dia",
+      "href": "https://www.diabrowser.com/",
+      "y": 0
+    },
+    {
+      "text": "Dia",
+      "href": "https://www.diabrowser.com/",
+      "y": 5352
+    },
+    {
+      "text": "diabrowser.com",
+      "href": "https://www.diabrowser.com/",
+      "y": 5479
+    },
+    {
+      "text": "Download Dia",
+      "href": "https://www.diabrowser.com/download",
+      "y": 5428
+    },
+    {
+      "text": "Download Arc for\u00a0macOS",
+      "href": "https://releases.arc.net/release/Arc-latest.dmg",
+      "y": 6119
+    },
+    {
+      "text": "Download Arc for\u00a0Windows",
+      "href": "https://releases.arc.net/windows/ArcInstaller.exe",
+      "y": 6157
+    },
+    {
+      "text": "resources.arc.net",
+      "href": "https://resources.arc.net/",
+      "y": 5755
+    },
+    {
+      "text": "Dia",
+      "href": "https://www.diabrowser.com/",
+      "y": 5805
+    },
+    {
+      "text": "Give Dia a\u00a0try.",
+      "href": "https://www.diabrowser.com/download",
+      "y": 5906
+    },
+    {
+      "text": "Learn more about Dia",
+      "href": "https://www.diabrowser.com/",
+      "y": 861
+    },
+    {
+      "text": "Download Dia",
+      "href": "https://www.diabrowser.com/download",
+      "y": 861
+    }
+  ],
+  "buttons": [
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "text": "Read announcement",
+      "y": 484
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "text": "Personal",
+      "y": 2543
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "text": "Work",
+      "y": 2543
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "text": "When will I no longer be able to use Arc?",
+      "y": 5165
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "text": "What is replacing Arc?",
+      "y": 5240
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "text": "Can I import Arc data into Dia?",
+      "y": 5315
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "text": "Can I export my tabs out of Arc?",
+      "y": 5391
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "text": "What happens to my Arc data?",
+      "y": 5466
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "text": "What about Arc\u00a0Search on mobile?",
+      "y": 5542
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "text": "I have a more specific question, where can I get help?",
+      "y": 5617
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "text": "What is Dia and why is it a good replacement for Arc?",
+      "y": 5692
+    }
+  ],
+  "imgs": [
+    {
+      "src": "https://arc.net/farewell/assets/signatures/rosey.webp",
+      "alt": "",
+      "w": 428,
+      "h": 259,
+      "y": 94
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/ben.webp",
+      "alt": "",
+      "w": 428,
+      "h": 389,
+      "y": 369
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/adena.webp",
+      "alt": "",
+      "w": 328,
+      "h": 176,
+      "y": 63
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/loren.webp",
+      "alt": "",
+      "w": 428,
+      "h": 253,
+      "y": 631
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/max-2.webp",
+      "alt": "",
+      "w": 342,
+      "h": 428,
+      "y": 455
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/rishi.webp",
+      "alt": "",
+      "w": 428,
+      "h": 164,
+      "y": 505
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/jeremy.webp",
+      "alt": "",
+      "w": 428,
+      "h": 218,
+      "y": 39
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/abby.webp",
+      "alt": "",
+      "w": 428,
+      "h": 189,
+      "y": 132
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/jlo.webp",
+      "alt": "",
+      "w": 309,
+      "h": 428,
+      "y": 559
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/samir.webp",
+      "alt": "",
+      "w": 428,
+      "h": 101,
+      "y": 576
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/elizabeth.webp",
+      "alt": "",
+      "w": 428,
+      "h": 145,
+      "y": 236
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/brahm-2.webp",
+      "alt": "",
+      "w": 428,
+      "h": 344,
+      "y": 493
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/jm-1.webp",
+      "alt": "",
+      "w": 428,
+      "h": 129,
+      "y": 45
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/hursh.webp",
+      "alt": "",
+      "w": 428,
+      "h": 140,
+      "y": 355
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/alexandra-1.webp",
+      "alt": "",
+      "w": 428,
+      "h": 197,
+      "y": 355
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/callan-3.webp",
+      "alt": "",
+      "w": 428,
+      "h": 201,
+      "y": 161
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/seb-1.webp",
+      "alt": "",
+      "w": 350,
+      "h": 428,
+      "y": 298
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/freddy.webp",
+      "alt": "",
+      "w": 428,
+      "h": 237,
+      "y": 645
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/connor-2.webp",
+      "alt": "",
+      "w": 428,
+      "h": 117,
+      "y": 94
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/brian.webp",
+      "alt": "",
+      "w": 428,
+      "h": 280,
+      "y": 203
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/patrick-m-1.webp",
+      "alt": "",
+      "w": 428,
+      "h": 177,
+      "y": 344
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/adam.webp",
+      "alt": "",
+      "w": 394,
+      "h": 194,
+      "y": 483
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/patrick-l-1.webp",
+      "alt": "",
+      "w": 428,
+      "h": 277,
+      "y": 627
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/matthew-3.webp",
+      "alt": "",
+      "w": 428,
+      "h": 277,
+      "y": 631
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/jessi-1.webp",
+      "alt": "",
+      "w": 428,
+      "h": 302,
+      "y": 82
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/joel.webp",
+      "alt": "",
+      "w": 428,
+      "h": 214,
+      "y": 36
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/dustin.webp",
+      "alt": "",
+      "w": 428,
+      "h": 239,
+      "y": 237
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/jane.webp",
+      "alt": "",
+      "w": 428,
+      "h": 362,
+      "y": 631
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/charlie-1.webp",
+      "alt": "",
+      "w": 428,
+      "h": 150,
+      "y": 338
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/renato-2.webp",
+      "alt": "",
+      "w": 428,
+      "h": 171,
+      "y": 648
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/tara.webp",
+      "alt": "",
+      "w": 428,
+      "h": 126,
+      "y": 258
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/christine.webp",
+      "alt": "",
+      "w": 428,
+      "h": 135,
+      "y": 373
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/kasper.webp",
+      "alt": "",
+      "w": 428,
+      "h": 181,
+      "y": 503
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/christian-1.webp",
+      "alt": "",
+      "w": 428,
+      "h": 223,
+      "y": 250
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/sherry-2.webp",
+      "alt": "",
+      "w": 428,
+      "h": 276,
+      "y": 249
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/saleem.webp",
+      "alt": "",
+      "w": 428,
+      "h": 192,
+      "y": 275
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/julia.webp",
+      "alt": "",
+      "w": 428,
+      "h": 187,
+      "y": 502
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/mikotaj.webp",
+      "alt": "",
+      "w": 428,
+      "h": 244,
+      "y": 367
+    },
+    {
+      "src": "https://arc.net/farewell/assets/josh-signature.webp",
+      "alt": "Josh",
+      "w": 0,
+      "h": 0,
+      "y": 1918
+    },
+    {
+      "src": "https://arc.net/farewell/assets/tbc-logo.svg",
+      "alt": "The Browser Company of New York",
+      "w": 0,
+      "h": 0,
+      "y": 2072
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/rosey.webp",
+      "alt": "",
+      "w": 428,
+      "h": 259,
+      "y": 2356
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/ben.webp",
+      "alt": "",
+      "w": 428,
+      "h": 389,
+      "y": 2217
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/adena.webp",
+      "alt": "",
+      "w": 328,
+      "h": 176,
+      "y": 2329
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/loren.webp",
+      "alt": "",
+      "w": 428,
+      "h": 253,
+      "y": 2215
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/max-2.webp",
+      "alt": "",
+      "w": 342,
+      "h": 428,
+      "y": 2229
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/rishi.webp",
+      "alt": "",
+      "w": 428,
+      "h": 164,
+      "y": 2361
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/jeremy.webp",
+      "alt": "",
+      "w": 428,
+      "h": 218,
+      "y": 2324
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/abby.webp",
+      "alt": "",
+      "w": 428,
+      "h": 189,
+      "y": 2317
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/jlo.webp",
+      "alt": "",
+      "w": 309,
+      "h": 428,
+      "y": 2339
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/samir.webp",
+      "alt": "",
+      "w": 428,
+      "h": 101,
+      "y": 2352
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/elizabeth.webp",
+      "alt": "",
+      "w": 428,
+      "h": 145,
+      "y": 2398
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/brahm-2.webp",
+      "alt": "",
+      "w": 428,
+      "h": 344,
+      "y": 2504
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/jm-1.webp",
+      "alt": "",
+      "w": 428,
+      "h": 129,
+      "y": 2516
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/hursh.webp",
+      "alt": "",
+      "w": 428,
+      "h": 140,
+      "y": 2447
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/alexandra-1.webp",
+      "alt": "",
+      "w": 428,
+      "h": 197,
+      "y": 2426
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/callan-3.webp",
+      "alt": "",
+      "w": 428,
+      "h": 201,
+      "y": 2536
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/seb-1.webp",
+      "alt": "",
+      "w": 350,
+      "h": 428,
+      "y": 2391
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/freddy.webp",
+      "alt": "",
+      "w": 428,
+      "h": 237,
+      "y": 2443
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/connor-2.webp",
+      "alt": "",
+      "w": 428,
+      "h": 117,
+      "y": 2404
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/brian.webp",
+      "alt": "",
+      "w": 428,
+      "h": 280,
+      "y": 2591
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/patrick-m-1.webp",
+      "alt": "",
+      "w": 428,
+      "h": 177,
+      "y": 2699
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/adam.webp",
+      "alt": "",
+      "w": 394,
+      "h": 194,
+      "y": 2586
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/patrick-l-1.webp",
+      "alt": "",
+      "w": 428,
+      "h": 277,
+      "y": 2729
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/matthew-3.webp",
+      "alt": "",
+      "w": 428,
+      "h": 277,
+      "y": 2614
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/jessi-1.webp",
+      "alt": "",
+      "w": 428,
+      "h": 302,
+      "y": 2696
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/joel.webp",
+      "alt": "",
+      "w": 428,
+      "h": 214,
+      "y": 2709
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/dustin.webp",
+      "alt": "",
+      "w": 428,
+      "h": 239,
+      "y": 2599
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/jane.webp",
+      "alt": "",
+      "w": 428,
+      "h": 362,
+      "y": 2595
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/charlie-1.webp",
+      "alt": "",
+      "w": 428,
+      "h": 150,
+      "y": 2591
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/renato-2.webp",
+      "alt": "",
+      "w": 428,
+      "h": 171,
+      "y": 2892
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/tara.webp",
+      "alt": "",
+      "w": 428,
+      "h": 126,
+      "y": 2762
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/christine.webp",
+      "alt": "",
+      "w": 428,
+      "h": 135,
+      "y": 2809
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/kasper.webp",
+      "alt": "",
+      "w": 428,
+      "h": 181,
+      "y": 2880
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/christian-1.webp",
+      "alt": "",
+      "w": 428,
+      "h": 223,
+      "y": 2759
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/sherry-2.webp",
+      "alt": "",
+      "w": 428,
+      "h": 276,
+      "y": 2759
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/saleem.webp",
+      "alt": "",
+      "w": 428,
+      "h": 192,
+      "y": 2745
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/julia.webp",
+      "alt": "",
+      "w": 428,
+      "h": 187,
+      "y": 2766
+    },
+    {
+      "src": "https://arc.net/farewell/assets/signatures/mikotaj.webp",
+      "alt": "",
+      "w": 428,
+      "h": 244,
+      "y": 2792
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-gmail.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2021
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-calendar.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2022
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-notion.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2021
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-figma.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2069
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-reddit.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2069
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-nyt.png",
+      "alt": "",
+      "w": 48,
+      "h": 48,
+      "y": 2069
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-spotify.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2116
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-adventure.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2246
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-airbnb.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2284
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-airbnb.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2322
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-airbnb.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2360
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-third-self.png",
+      "alt": "",
+      "w": 32,
+      "h": 32,
+      "y": 2438
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-nyt.png",
+      "alt": "",
+      "w": 48,
+      "h": 48,
+      "y": 2476
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-nyt.png",
+      "alt": "",
+      "w": 48,
+      "h": 48,
+      "y": 2514
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-beatles.png",
+      "alt": "",
+      "w": 64,
+      "h": 41,
+      "y": 2551
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-jazz.png",
+      "alt": "",
+      "w": 32,
+      "h": 32,
+      "y": 2671
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-hendrix.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2709
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-nike.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2749
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-vox.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2787
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-notion.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2825
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-activity.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2863
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-design.svg",
+      "alt": "",
+      "w": 24,
+      "h": 24,
+      "y": 2900
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-activity.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2021
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-github.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2021
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-notion.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2021
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-figma.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2069
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-calendar.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2070
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-gmail.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2069
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-figma.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2115
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-notion.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2246
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-figma.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2284
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-design.svg",
+      "alt": "",
+      "w": 24,
+      "h": 24,
+      "y": 2322
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-github.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2360
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-activity.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2438
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-discord.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2476
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-notion.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2514
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-calendar.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2637
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-gmail.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2674
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-github.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2712
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-notion.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2749
+    },
+    {
+      "src": "https://arc.net/farewell/assets/chat-icon.svg",
+      "alt": "",
+      "w": 19,
+      "h": 17,
+      "y": 1976
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-gmail.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2021
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-calendar.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2022
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-notion.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2021
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-figma.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2069
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-reddit.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2069
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-nyt.png",
+      "alt": "",
+      "w": 48,
+      "h": 48,
+      "y": 2069
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-spotify.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2116
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-adventure.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2246
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-airbnb.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2284
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-airbnb.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2322
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-airbnb.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2360
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-third-self.png",
+      "alt": "",
+      "w": 32,
+      "h": 32,
+      "y": 2438
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-nyt.png",
+      "alt": "",
+      "w": 48,
+      "h": 48,
+      "y": 2476
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-nyt.png",
+      "alt": "",
+      "w": 48,
+      "h": 48,
+      "y": 2514
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-beatles.png",
+      "alt": "",
+      "w": 64,
+      "h": 41,
+      "y": 2551
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-jazz.png",
+      "alt": "",
+      "w": 32,
+      "h": 32,
+      "y": 2671
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-hendrix.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2709
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-nike.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2749
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-vox.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2787
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-notion.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2825
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-activity.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2863
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-design.svg",
+      "alt": "",
+      "w": 24,
+      "h": 24,
+      "y": 2900
+    },
+    {
+      "src": "https://arc.net/farewell/assets/chat-icon.svg",
+      "alt": "",
+      "w": 19,
+      "h": 17,
+      "y": 1976
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-gmail.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2927
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-calendar.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2928
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-notion.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 2927
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-adventure.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 3010
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-airbnb.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 3047
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-third-self.png",
+      "alt": "",
+      "w": 32,
+      "h": 32,
+      "y": 3126
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-nyt.png",
+      "alt": "",
+      "w": 48,
+      "h": 48,
+      "y": 3164
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-hendrix.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 3242
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-jazz.png",
+      "alt": "",
+      "w": 32,
+      "h": 32,
+      "y": 3318
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-nike.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 3362
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-vox.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 3399
+    },
+    {
+      "src": "https://arc.net/farewell/assets/chat-icon.svg",
+      "alt": "",
+      "w": 19,
+      "h": 17,
+      "y": 2882
+    },
+    {
+      "src": "https://arc.net/farewell/assets/command-key.svg",
+      "alt": "Command",
+      "w": 11,
+      "h": 11,
+      "y": 4044
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-gmail.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 3482
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-calendar.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 3482
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-notion.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 3482
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-spotify.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 3527
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-third-self.png",
+      "alt": "",
+      "w": 32,
+      "h": 32,
+      "y": 3620
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-nyt.png",
+      "alt": "",
+      "w": 48,
+      "h": 48,
+      "y": 3658
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-nyt.png",
+      "alt": "",
+      "w": 48,
+      "h": 48,
+      "y": 3695
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-beatles.png",
+      "alt": "",
+      "w": 64,
+      "h": 41,
+      "y": 3733
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-nike.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 3774
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-vox.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 3812
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-notion.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 3849
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-activity.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 3887
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-design.svg",
+      "alt": "",
+      "w": 24,
+      "h": 24,
+      "y": 3925
+    },
+    {
+      "src": "https://arc.net/farewell/assets/chat-icon.svg",
+      "alt": "",
+      "w": 19,
+      "h": 17,
+      "y": 3436
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-gmail.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 3501
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-calendar.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 3502
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-spotify.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 3560
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-vox.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 3632
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-jazz.png",
+      "alt": "",
+      "w": 32,
+      "h": 32,
+      "y": 3682
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-nyt.png",
+      "alt": "",
+      "w": 48,
+      "h": 48,
+      "y": 3731
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-airbnb.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 3781
+    },
+    {
+      "src": "https://arc.net/farewell/assets/chat-icon.svg",
+      "alt": "",
+      "w": 19,
+      "h": 17,
+      "y": 3442
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-gmail.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 4317
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-calendar.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 4318
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-notion.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 4317
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-figma.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 4364
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-reddit.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 4364
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-nyt.png",
+      "alt": "",
+      "w": 48,
+      "h": 48,
+      "y": 4364
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-spotify.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 4412
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-adventure.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 4542
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-airbnb.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 4580
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-airbnb.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 4618
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-airbnb.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 4656
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-third-self.png",
+      "alt": "",
+      "w": 32,
+      "h": 32,
+      "y": 4734
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-nyt.png",
+      "alt": "",
+      "w": 48,
+      "h": 48,
+      "y": 4772
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-nyt.png",
+      "alt": "",
+      "w": 48,
+      "h": 48,
+      "y": 4810
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-beatles.png",
+      "alt": "",
+      "w": 64,
+      "h": 41,
+      "y": 4847
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-jazz.png",
+      "alt": "",
+      "w": 32,
+      "h": 32,
+      "y": 4967
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-hendrix.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 5004
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-nike.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 5045
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-vox.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 5083
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-notion.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 5121
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-activity.png",
+      "alt": "",
+      "w": 64,
+      "h": 64,
+      "y": 5158
+    },
+    {
+      "src": "https://arc.net/farewell/assets/fav-design.svg",
+      "alt": "",
+      "w": 24,
+      "h": 24,
+      "y": 5196
+    },
+    {
+      "src": "https://arc.net/farewell/assets/chat-icon.svg",
+      "alt": "",
+      "w": 19,
+      "h": 17,
+      "y": 4272
+    },
+    {
+      "src": "https://arc.net/farewell/assets/import-icon.svg",
+      "alt": "",
+      "w": 22,
+      "h": 18,
+      "y": 4761
+    },
+    {
+      "src": "https://arc.net/farewell/assets/apple-logo.svg",
+      "alt": "",
+      "w": 13,
+      "h": 16,
+      "y": 6124
+    },
+    {
+      "src": "https://arc.net/farewell/assets/windows-logo.svg",
+      "alt": "",
+      "w": 14,
+      "h": 14,
+      "y": 6163
+    },
+    {
+      "src": "https://arc.net/farewell/assets/tbc-logo.svg",
+      "alt": "The Browser Company of New York",
+      "w": 0,
+      "h": 0,
+      "y": 5937
+    },
+    {
+      "src": "https://arc.net/farewell/assets/import-icon.svg",
+      "alt": "",
+      "w": 22,
+      "h": 18,
+      "y": 882
+    }
+  ],
+  "videos": [],
+  "bodyText": "A farewell to Arc\n\nArc is shutting down in 15 days\n\nArc, the\u00a0original browser by The\u00a0Browser\u00a0Company, is\u00a0being shut down on\u00a0December\u00a022,\u00a02026.\nScroll to\u00a0read what\u2019s happening and\u00a0see what\u2019s\u00a0next.\n\nRead announcement\nTimeline\n\nOctober 22\n\nNew Arc accounts can no longer be created. For\u00a0existing Arc members, nothing will change yet. The\u00a0latest version of\u00a0Arc adds an\u00a0option to\u00a0export all of\u00a0your data out of\u00a0Arc, and\u00a0an\u00a0even smoother import\u00a0into\u00a0Dia.\n\nNovember 23\n\nOn\u00a0iOS and\u00a0Android, Browse for\u00a0Me and\u00a0other AI features will be disabled. Arc\u00a0Search will continue working as\u00a0a\u00a0browser, but you will no longer be able to\u00a0sign in\u00a0or\u00a0sync\u00a0your\u00a0tabs.\n\nDecember 22\n\nYou will no longer be able to\u00a0access or\u00a0use Arc on\u00a0macOS or\u00a0Windows. Arc accounts will be deactivated, with their personal data deleted within 30\u00a0days. Arc\u00a0Search for\u00a0Android will be pulled from the\u00a0Google Play\u00a0Store.\n\nBring your Arc setup to\u00a0Dia\n\nDia is\u00a0the\u00a0browser we\u00a0built to\u00a0replace Arc. Dia has the\u00a0features you love, with increased speed and\u00a0security. Easily import your tabs, spaces, settings, and\u00a0more in\u00a0just a\u00a0few\u00a0clicks.\n\nSpaces\nThemes\nFolders\nSidebar\nPinned Tabs\nAir Traffic Control\nYour Spaces are now Profiles\nPersonal\nWork\n\nThey come over to\u00a0Dia with all your info. Use Profiles for\u00a0work, personal browsing, and\u00a0everything in\u00a0between. Swipe between them to\u00a0switch contexts just like in\u00a0Arc.\n\nPersonal\nSpotify\n\ud83d\udcd6\nRead Later\n\ud83d\ude99\nRoad Trip\nAdventure Journal #36\nAirbnb San Diego, CA\nMidcentury Home with Pool\nTiny Home with a View\n\ud83d\udcd6\nReading List\nThe Third Self\nThe New York Times - Discover the latest\nSomething Rich and Strange\nThe Beatles Behind the Scenes\n\ud83e\ude90\nSpace Travel\n\ud83c\udfb8\nMusic\nBest Jazz Albums of All Times\nHow Jimi Hendrix Got His Unique Sound\nNike ACG Ultrafly Trail\nVox on Culture\nJoshua Tree Roadtrip\nActivity - The Browser Company\nDesign \u203a Projects\nNew Tab\nDia \u2014 2026 H2\n\ud83d\udccc\nStandups\n\ud83d\ude80\nH2 Launch\nLaunch plan\nArc\u2019s greatest hits\nDesign \u203a Projects\nSidebar tabs \u00b7 Pull Request #482\n\ud83d\udcac\nFeedback\n#dia-feedback\nArc Members \u00b7 Discord\nSwitcher interviews\n\ud83e\uddea\nPrototypes\n\ud83d\udcca\nMetrics\nWeek 42 \u00b7 Calendar\nInbox (12)\nReviews requested\nQ4 planning\nNew Tab\nspotify.com\nChat\nGive every Profile its own color\n\nPick a\u00a0theme for\u00a0each Profile, so work and\u00a0personal look different at\u00a0a\u00a0glance. Then turn the\u00a0dial to\u00a0take it\u00a0from a\u00a0subtle wash all the\u00a0way up to\u00a011.\n\nPersonal\nSpotify\n\ud83d\udcd6\nRead Later\n\ud83d\ude99\nRoad Trip\nAdventure Journal #36\nAirbnb San Diego, CA\nMidcentury Home with Pool\nTiny Home with a View\n\ud83d\udcd6\nReading List\nThe Third Self\nThe New York Times - Discover the latest\nSomething Rich and Strange\nThe Beatles Behind the Scenes\n\ud83e\ude90\nSpace Travel\n\ud83c\udfb8\nMusic\nBest Jazz Albums of All Times\nHow Jimi Hendrix Got His Unique Sound\nNike ACG Ultrafly Trail\nVox on Culture\nJoshua Tree Roadtrip\nActivity - The Browser Company\nDesign \u203a Projects\nNew Tab\nspotify.com\nChat\nYour Folders are now nestable Tab Groups\n\nThey import from Arc with their tabs inside. Drag one Tab Group into another to\u00a0nest it, just like Folders inside Folders in\u00a0Arc.\n\nPersonal\n\ud83d\ude99\nRoad Trip\nAdventure Journal #36\nAirbnb San Diego, CA\n\ud83d\udcd6\nReading List\nThe Third Self\nSomething Rich and Strange\n\ud83c\udfb8\nPlaylists\nHow Jimi Hendrix Got His Unique Sound\n\ud83c\udfb7\nJazz\nBest Jazz Albums of All Times\nNike ACG Ultrafly Trail\nVox on Culture\nNew Tab\nairbnb.com/rooms/san-diego\nChat\nKeep your tabs in the Sidebar\n\nChoose Sidebar tabs for\u00a0the\u00a0familiar vertical layout. Keep your tabs close by, or\u00a0hide the\u00a0sidebar with \n/\nCtrl\n+\nS\n when you need to\u00a0focus.\n\nPersonal\nSpotify\n\ud83d\udcd6\nReading List\nThe Third Self\nThe New York Times - Discover the latest\nSomething Rich and Strange\nThe Beatles Behind the Scenes\nNike ACG Ultrafly Trail\nVox on Culture\nJoshua Tree Roadtrip\nActivity - The Browser Company\nDesign \u203a Projects\nNew Tab\nspotify.com\nChat\nBring your Pinned Tabs and Favorites\n\nThey come over from Arc when you import, with their custom names intact. Your everyday sites stay easy to\u00a0reach.\n\nPersonal\nSpotify\nVox on Culture\nBest Jazz Albums of All Times\nMorning paper\nAirbnb San Diego, CA\nNew Tab\nspotify.com\nChat\nSend every link to the right Profile\n\nYour Air Traffic Control routes come over from Arc exactly as\u00a0you had them, as\u00a0Link Rules. Dia also suggests new rules when you move tabs between Profiles.\n\nPersonal\nSpotify\n\ud83d\udcd6\nRead Later\n\ud83d\ude99\nRoad Trip\nAdventure Journal #36\nAirbnb San Diego, CA\nMidcentury Home with Pool\nTiny Home with a View\n\ud83d\udcd6\nReading List\nThe Third Self\nThe New York Times - Discover the latest\nSomething Rich and Strange\nThe Beatles Behind the Scenes\n\ud83e\ude90\nSpace Travel\n\ud83c\udfb8\nMusic\nBest Jazz Albums of All Times\nHow Jimi Hendrix Got His Unique Sound\nNike ACG Ultrafly Trail\nVox on Culture\nJoshua Tree Roadtrip\nActivity - The Browser Company\nDesign \u203a Projects\nNew Tab\nspotify.com\nChat\nLink Rules\n+ Add Rule\nDomain\ncontains\ngithub\nOpen in\nWork\nDomain\ncontains\nfigma\nOpen in\nWork\nDomain\ncontains\nexample.com\nOpen in\nPersonal\nCancel\nSave\nMove your Arc setup to Dia\nQuestions\nWhen will I no longer be able to use Arc?\n\nArc for\u00a0macOS and\u00a0Windows will remain available until December\u00a022, 2026. Until then, Arc will continue to\u00a0work as\u00a0usual and\u00a0will receive basic\u00a0updates.\n\nOn\u00a0December\u00a022, 2026, Arc for\u00a0macOS and\u00a0Windows will stop working, and\u00a0you will no longer be able to\u00a0sign in\u00a0to\u00a0your Arc\u00a0account.\n\nAs\u00a0of\u00a0October\u00a022, 2026, new Arc accounts can no longer be created. Existing accounts are not affected by\u00a0this\u00a0change.\n\nWhat is replacing Arc?\n\nDia is\u00a0replacing Arc. It\u2019s the\u00a0new browser from the\u00a0team that built Arc, and\u00a0it\u00a0keeps the\u00a0Arc features you rely on, like vertical tabs in\u00a0the\u00a0Sidebar, Spaces (now called Profiles), Pinned Tabs, Folders, and\u00a0Split View. You can bring your Arc data (passwords, extensions, profiles, tabs) over in\u00a0a\u00a0few clicks, and\u00a0Dia is\u00a0free to\u00a0download for\u00a0macOS and\u00a0Windows at\u00a0diabrowser.com.\n\nCan I import Arc data into Dia?\n\nYes, in\u00a0just a\u00a0few clicks during sign up. Download Dia, and\u00a0when it\u00a0asks which browser to\u00a0import from, select Arc. Dia brings over your passwords, history, tabs, Profiles, Folders, bookmarks, and\u00a0extensions, on\u00a0both macOS and\u00a0Windows.\n\nAlready using Dia? You can import from Arc at\u00a0any time before December\u00a022, 2026. On\u00a0macOS, go to\u00a0Dia\u00a0> Import from Another Browser from the\u00a0Mac menu bar. On\u00a0Windows, open the\u00a0Dia app menu and\u00a0select Import from another browser.\n\nCan I export my tabs out of Arc?\n\nYes. If\u00a0you\u2019re moving to\u00a0Dia, you don\u2019t need to\u00a0export anything first, because Dia brings your logins, extensions, Spaces, Favorites, Pinned Tabs and\u00a0Folders straight over from\u00a0Arc.\n\nIf\u00a0you\u2019d like to\u00a0use your tabs in\u00a0another browser, you can save them as\u00a0a\u00a0list of\u00a0links before December\u00a022, 2026.\n\nON MACOS\nGo to\u00a0Arc\u00a0> Settings in\u00a0the\u00a0Mac menu\u00a0bar.\nSelect Advanced, then Export Data.\nChoose where to\u00a0save the\u00a0file, then select Save.\nON WINDOWS\nOpen Arc\u2019s settings: press \nCtrl\n+\n,\n, or\u00a0open the\u00a0Arc menu and\u00a0select Settings.\nIn\u00a0the\u00a0Advanced section, find Export Spaces and\u00a0tabs and\u00a0select Export Data.\nChoose where to\u00a0save the\u00a0file, then select Save.\n\nHaven\u2019t opened Arc in\u00a0a\u00a0while? You can still export your data before December\u00a022. Download Arc again using the\u00a0link for\u00a0your computer, then export your data from inside the\u00a0app.\n\nDownload Arc for\u00a0macOS\nDownload Arc for\u00a0Windows\nON IOS (ARC\u00a0SEARCH)\n\nTap the\u00a0Tab Switcher icon in\u00a0the\u00a0bottom-left corner, tap Settings, then tap Export Data to\u00a0share or\u00a0copy a\u00a0list of\u00a0your open\u00a0tabs.\n\nON ANDROID (ARC\u00a0SEARCH)\n\nTap the\u00a0Tab Switcher (the\u00a0stacked tabs button) in\u00a0the\u00a0bottom-left corner, tap Settings (\u2699\ufe0f), tap Storage, then tap Export data to\u00a0share or\u00a0copy a\u00a0list of\u00a0your open\u00a0tabs.\n\nWhat happens to my Arc data?\n\nWe\u00a0will deactivate all Arc accounts on\u00a0December\u00a022, 2026. Once an\u00a0Arc account is\u00a0deactivated, personal data related to\u00a0the\u00a0account is\u00a0deleted within\u00a030\u00a0days.\n\nIf\u00a0you have an\u00a0account for\u00a0both Dia and\u00a0Arc, this will only affect personal data related to\u00a0your Arc\u00a0account.\n\nAs\u00a0of\u00a0December\u00a022, 2026, we\u00a0will no longer be able to\u00a0identify or\u00a0retrieve Arc user data for\u00a0data requests. To\u00a0keep your data, export it\u00a0from Arc or\u00a0import it\u00a0into Dia before December\u00a022, 2026. For\u00a0instructions, see the\u00a0FAQs \u201cCan I\u00a0export my tabs out of\u00a0Arc?\u201d and\u00a0\u201cCan I\u00a0import Arc data into\u00a0Dia?\u201d.\n\nWhat about Arc\u00a0Search on mobile?\n\nBecause Arc is\u00a0shutting down, Arc\u00a0Search is\u00a0changing on\u00a0iOS and\u00a0Android. Here\u2019s what to\u00a0expect on\u00a0each\u00a0platform.\n\nARC\u00a0SEARCH ON IOS\nNovember\u00a023, 2026: Browse for\u00a0Me and\u00a0other AI features turn off, and\u00a0you can no longer sign in\u00a0or\u00a0sync with Arc. You\u2019ll still be able to\u00a0use a\u00a0lite version of\u00a0the\u00a0mobile browser.\nTo\u00a0save your open tabs, go to\u00a0Settings\u00a0> Export Open\u00a0Tabs\u2026\nARC\u00a0SEARCH ON ANDROID\nNovember\u00a023, 2026: Browse for\u00a0Me and\u00a0other AI features turn off, and\u00a0you can no longer sign in\u00a0or\u00a0sync with\u00a0Arc.\nDecember\u00a022, 2026: Arc\u00a0Search for\u00a0Android is\u00a0deprecated fully and\u00a0removed from the\u00a0Google Play Store.\nTo\u00a0save your open tabs, go to\u00a0App Settings\u00a0> Export Data.\nI have a more specific question, where can I get help?\n\nUntil December\u00a022, 2026, you can reach our\u00a0team through the\u00a0chat on\u00a0the\u00a0Arc Help Center at\u00a0resources.arc.net. The\u00a0Help Center also covers the\u00a0full Arc deprecation timeline, how to\u00a0move to\u00a0Dia, and\u00a0how to\u00a0export or\u00a0delete your Arc\u00a0data.\n\nAlready using Dia? You can chat with Dia\u2019s support team from inside Dia. On\u00a0macOS, go to\u00a0Help\u00a0> Chat with Support. On\u00a0Windows, open the\u00a0Dia app menu and\u00a0select Help\u00a0> Chat with support.\n\nWhat is Dia and why is it a good replacement for Arc?\n\nDia is\u00a0made by\u00a0the\u00a0team that made Arc, and\u00a0it\u2019s where all of\u00a0our\u00a0focus is\u00a0going, including our\u00a0whole security team. It\u2019s built from the\u00a0ground up for\u00a0today\u2019s security threats, it\u00a0has Arc\u2019s greatest hits, and\u00a0it\u2019s a\u00a0lot faster. The\u00a0browser features you use in\u00a0Arc are\u00a0free\u00a0in\u00a0Dia, and\u00a0the\u00a0AI is\u00a0optional. Give Dia a\u00a0try.\n\nImport your Arc setup to\u00a0Dia\n\nThe\u00a0new browser from the\u00a0team that built\u00a0Arc\n\nLearn more about Dia\nDownload Dia"
+}
